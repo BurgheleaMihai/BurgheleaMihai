@@ -1,16 +1,23 @@
-## Hi there 👋
+# Mihai Burghelea
 
-<!--
-**BurgheleaMihai/BurgheleaMihai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Politehnica University of Timisoara.
 
-Here are some ideas to get you started:
+## Technologies
+- C
+- Java
+- SQL
+- Verilog
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### ToyORB – Java Distributed System
+Implementation of the Broker architectural pattern using Java sockets.
+
+### Digital Circuits in Verilog
+Implementation of several combinational and sequential circuits.
+
+### Data Structures and Graph Algorithms in C
+Binary Search Tree, B-Tree and graph algorithms such as Prim, Kruskal and Dijkstra.
+
+### SQL University Database Queries
+Collection of SQL queries demonstrating joins, subqueries and aggregation functions.
